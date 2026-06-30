@@ -1,0 +1,147 @@
+{
+  "model": "connected-cell terrain bathtub flood fill",
+  "description": "Only cells below each absolute water level and connected to the river seed are included. Each polygon also carries a DEM-sampled bed_elevation_m and per-vertex wall_min_heights for true 3D volume rendering.",
+  "dem_source": "data\\cartodem_utm44n.tif",
+  "river_source": "data\\alaknanda_river_utm44n.geojson",
+  "dem_crs": "EPSG:32644",
+  "river_buffer_dem_crs_units": 45.0,
+  "connectivity": 8,
+  "level_unit": "meters above DEM vertical datum",
+  "levels": [
+    {
+      "level": 1260.0,
+      "file": "flood_levels/level_1260p00.geojson",
+      "flooded_cells": 56160,
+      "polygon_count": 13,
+      "area_in_dem_crs_units_squared": 46582355.0685586
+    },
+    {
+      "level": 1265.0,
+      "file": "flood_levels/level_1265p00.geojson",
+      "flooded_cells": 56440,
+      "polygon_count": 13,
+      "area_in_dem_crs_units_squared": 46814603.277589835
+    },
+    {
+      "level": 1270.0,
+      "file": "flood_levels/level_1270p00.geojson",
+      "flooded_cells": 56685,
+      "polygon_count": 4,
+      "area_in_dem_crs_units_squared": 47017820.46049306
+    },
+    {
+      "level": 1275.0,
+      "file": "flood_levels/level_1275p00.geojson",
+      "flooded_cells": 56928,
+      "polygon_count": 2,
+      "area_in_dem_crs_units_squared": 47219378.72761705
+    },
+    {
+      "level": 1280.0,
+      "file": "flood_levels/level_1280p00.geojson",
+      "flooded_cells": 57187,
+      "polygon_count": 6,
+      "area_in_dem_crs_units_squared": 47434208.32096994
+    },
+    {
+      "level": 1285.0,
+      "file": "flood_levels/level_1285p00.geojson",
+      "flooded_cells": 57431,
+      "polygon_count": 4,
+      "area_in_dem_crs_units_squared": 47636596.04598489
+    },
+    {
+      "level": 1290.0,
+      "file": "flood_levels/level_1290p00.geojson",
+      "flooded_cells": 57689,
+      "polygon_count": 5,
+      "area_in_dem_crs_units_squared": 47850596.18144712
+    },
+    {
+      "level": 1295.0,
+      "file": "flood_levels/level_1295p00.geojson",
+      "flooded_cells": 57952,
+      "polygon_count": 15,
+      "area_in_dem_crs_units_squared": 48068743.60635895
+    },
+    {
+      "level": 1300.0,
+      "file": "flood_levels/level_1300p00.geojson",
+      "flooded_cells": 58192,
+      "polygon_count": 16,
+      "area_in_dem_crs_units_squared": 48267813.49981492
+    },
+    {
+      "level": 1305.0,
+      "file": "flood_levels/level_1305p00.geojson",
+      "flooded_cells": 58478,
+      "polygon_count": 3,
+      "area_in_dem_crs_units_squared": 48505038.45618135
+    },
+    {
+      "level": 1310.0,
+      "file": "flood_levels/level_1310p00.geojson",
+      "flooded_cells": 58752,
+      "polygon_count": 3,
+      "area_in_dem_crs_units_squared": 48732309.917878136
+    },
+    {
+      "level": 1315.0,
+      "file": "flood_levels/level_1315p00.geojson",
+      "flooded_cells": 58992,
+      "polygon_count": 4,
+      "area_in_dem_crs_units_squared": 48931379.81133199
+    },
+    {
+      "level": 1320.0,
+      "file": "flood_levels/level_1320p00.geojson",
+      "flooded_cells": 59265,
+      "polygon_count": 7,
+      "area_in_dem_crs_units_squared": 49157821.81513845
+    },
+    {
+      "level": 1325.0,
+      "file": "flood_levels/level_1325p00.geojson",
+      "flooded_cells": 59504,
+      "polygon_count": 1,
+      "area_in_dem_crs_units_squared": 49356062.250705145
+    },
+    {
+      "level": 1330.0,
+      "file": "flood_levels/level_1330p00.geojson",
+      "flooded_cells": 59730,
+      "polygon_count": 5,
+      "area_in_dem_crs_units_squared": 49543519.733706966
+    },
+    {
+      "level": 1335.0,
+      "file": "flood_levels/level_1335p00.geojson",
+      "flooded_cells": 59963,
+      "polygon_count": 12,
+      "area_in_dem_crs_units_squared": 49736783.42193737
+    },
+    {
+      "level": 1340.0,
+      "file": "flood_levels/level_1340p00.geojson",
+      "flooded_cells": 60191,
+      "polygon_count": 9,
+      "area_in_dem_crs_units_squared": 49925899.82071991
+    },
+    {
+      "level": 1345.0,
+      "file": "flood_levels/level_1345p00.geojson",
+      "flooded_cells": 60400,
+      "polygon_count": 3,
+      "area_in_dem_crs_units_squared": 50099256.519603945
+    },
+    {
+      "level": 1350.0,
+      "file": "flood_levels/level_1350p00.geojson",
+      "flooded_cells": 60600,
+      "polygon_count": 2,
+      "area_in_dem_crs_units_squared": 50265148.09748448
+    }
+  ],
+  "min_level": 1260.0,
+  "max_level": 1350.0
+}

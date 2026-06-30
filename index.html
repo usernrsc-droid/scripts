@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Connected Terrain Flood-Fill Viewer</title>
+
+    <!-- Match the Cesium version you already use if needed. -->
+    <script src="https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Cesium.js"></script>
+    <link
+      href="https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Widgets/widgets.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="cesiumContainer"></div>
+
+    <aside id="controlPanel">
+      <h1>Flood-fill water level</h1>
+
+      <label class="field">
+        <span>Relative river water level</span>
+        <input
+          id="levelSlider"
+          type="range"
+          min="0"
+          max="0"
+          step="1"
+          value="0"
+          disabled
+        />
+      </label>
+
+      <div class="readout">
+        <div><strong id="levelLabel">Loading…</strong></div>
+        <div id="floodStats">GeoJSON flood levels not loaded yet.</div>
+      </div>
+
+      <div class="buttonRow">
+        <button id="prevButton">Previous</button>
+        <button id="nextButton">Next</button>
+      </div>
+
+      <label class="checkboxRow">
+        <input id="waterToggle" type="checkbox" checked />
+        <span>Show water</span>
+      </label>
+
+      <label class="checkboxRow">
+        <input id="riverToggle" type="checkbox" checked />
+        <span>Show river line</span>
+      </label>
+
+      <p class="note">
+        The water polygon is precomputed from DEM cells that are below H and
+        connected to the river. It is not a simple fixed buffer.
+      </p>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
